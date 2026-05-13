@@ -39,16 +39,21 @@ const species: Species[] = [
     {    
         Especies: "Erkref",
         SubSpecies: [
-            {SubEspecies : "Alticimo"},
-            {SubEspecies : "Florestal"},
-            {SubEspecies : "Cavernoso"}
+            {SubEspecies : "Alticimo", Modifiers : {Strengh: 6, Dexterity: 2, Constitution: 4, Inteligence: 0, Wisdom: 0, Influence: 10}},
+            {SubEspecies : "Florestal", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: -2, Inteligence: 4, Wisdom: 6, Influence: 6}},
+            {SubEspecies : "Cavernoso", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 4, Inteligence: 6, Wisdom: 2, Influence: 0}}
         ]
     },
     //UnterMann
     {
         Especies : "UnterMann",
         SubSpecies: [
-            {SubEspecies: "Tesla"}
+            {SubEspecies: "Steam", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}}
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}}
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}}
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}}
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}}
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
         ]
     },
     //KrunsterMann
