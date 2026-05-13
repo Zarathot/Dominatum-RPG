@@ -21,23 +21,15 @@ type Attributes = {
 };
 
 type SubSpecies = { 
-    
     SubEspecies : string;
-
     Modifiers?: Partial<Attributes>;
-
     allowedCultures?: string[];
-
 };
 
 type Culture = { 
-    
-    Cultura : string
-
+    Cultura : string;
     Modifiers?: Partial<Attributes>;
-
     allowedReligion?: string[];
-
 };
 
 type Religion = { 
@@ -47,21 +39,14 @@ type Religion = {
 };
 
 type Deuses ={
-
     Deus: string;
-
     Modifiers: Partial<Attributes>;
-
 };
 
 type Species = { 
-    
     Especies : string;
-
     SubSpecies?: SubSpecies[];
-
     Modifiers?: Partial<Attributes>;
-
 };
 
 const species: Species[] = [
