@@ -8,14 +8,6 @@
 //  When a player create a Character: they can choise witch city and kindom they come (Will depend of they BG)
 //  Some Kindoms and Land's can become be characterist of culture then character and can give Buff or Nerff on they.
 //  Like: A Human Egipcious can go to north. But they will got a D6 less then Stamina and a d4 less in Dex.
-type Attributes = {
-    Strengh : number;
-    Dexterity : number;
-    Constitution : number;
-    Inteligence: number;
-    Wisdom: number;
-    Influence: number;
-};
 
 type SubSpecies = { 
     SubEspecies : string;
