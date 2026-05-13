@@ -15,12 +15,6 @@ type SubSpecies = {
     allowedCultures?: string[];
 };
 
-type Religion = { 
-    Religiao : string
-    Modifiers?: Partial<Attributes>;
-    Deuses?: string[];
-};
-
 type Species = { 
     Especies : string;
     SubSpecies?: SubSpecies[];
@@ -33,7 +27,7 @@ const species: Species[] = [
         Especies: "Humano",
         SubSpecies: [
             {SubEspecies : "Imperium", Modifiers : {Strengh:2, Dexterity:10, Constitution:6,Inteligence:-2,Wisdom:8,Influence:6}},
-            {SubEspecies : "Egipscio"},
+            {SubEspecies : "Egipscio", Modifiers: {Strengh}},
             {SubEspecies : "Costeiro"},
             {SubEspecies : "Nortenho"},
             {SubEspecies : "Superior"}
@@ -168,14 +162,3 @@ const species: Species[] = [
         ]
     }
 ];
-
-const BASE_ATRIBUTES: Attributes = {
-
-    Strengh : 10,
-    Dexterity : 10,
-    Constitution : 10,
-    Inteligence : 10,
-    Wisdom : 10,
-    Influence : 10
-
-};
