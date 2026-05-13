@@ -15,12 +15,6 @@ type SubSpecies = {
     allowedCultures?: string[];
 };
 
-type Culture = { 
-    Cultura : string;
-    Modifiers?: Partial<Attributes>;
-    allowedReligion?: string[];
-};
-
 type Religion = { 
     Religiao : string
     Modifiers?: Partial<Attributes>;
