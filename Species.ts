@@ -27,11 +27,6 @@ type Religion = {
     Deuses?: string[];
 };
 
-type Deuses ={
-    Deus: string;
-    Modifiers: Partial<Attributes>;
-};
-
 type Species = { 
     Especies : string;
     SubSpecies?: SubSpecies[];
