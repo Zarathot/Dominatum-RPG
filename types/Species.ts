@@ -48,19 +48,22 @@ const species: Species[] = [
     {
         Especies : "UnterMann",
         SubSpecies: [
-            {SubEspecies: "Steam", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}}
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}}
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}}
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}}
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}}
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
+            {SubEspecies: "Steam", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}},
+            {SubEspecies: "Hextec", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}},
+            {SubEspecies: "Tesla", Modifiers : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}},
+            {SubEspecies: "Nuclear", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}},
+            {SubEspecies: "Solar", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
+            {SubEspecies: "Vulcan", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
         ]
     },
     //KrunsterMann
     {
         Especies: "KrunsterMann",
         SubSpecies: [
-            {SubEspecies : "Motanhoso"}
+            {SubEspecies : "Motanhoso", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8 }},
+            {SubEspecies : "Pantanes", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 8, Influence: 10 }},
+            {SubEspecies : "Maritmo", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 8, Wisdom: 8, Influence: 6 }},
+            {SubEspecies : "Serpentai", Modifiers : {Strengh: 6, Dexterity: 12, Constitution: 2, Inteligence: 0, Wisdom: 4, Influence: -2 }},
         ]
     },
     //WollMann
