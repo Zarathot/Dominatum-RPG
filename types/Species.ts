@@ -71,7 +71,7 @@ const species: Species[] = [
         Especies: "WollMann",
         SubSpecies: [
             {SubEspecies : "Bestialys", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 6}},
-            {SubEspecies : "Agilitys", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}}
+            {SubEspecies : "Agilitys", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
             {SubEspecies : "Erghtipyos", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 10}},
             {SubEspecies : "Mares", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
             {SubEspecies : "Florectus", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
