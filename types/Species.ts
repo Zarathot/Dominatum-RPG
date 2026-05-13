@@ -31,8 +31,8 @@ const species: Species[] = [
             {SubEspecies : "Imperium", Modifiers : {Strengh: 2, Dexterity: 10, Constitution: 6,Inteligence: -2, Wisdom: 8, Influence: 6}},
             {SubEspecies : "Egipscio", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 4, Inteligence: 10, Wisdom: -2, Influence: 4}},
             {SubEspecies : "Costeiro", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 8, Inteligence: 0, Wisdom: 6, Influence: 2}},
-            {SubEspecies : "Nortenho"},
-            {SubEspecies : "Superior"}
+            {SubEspecies : "Nortenho", Modifiers : {Strengh: 10, Dexterity: 4, Constitution: 6, Inteligence: 0, Wisdom: 2, Influence: 8}},
+            {SubEspecies : "Superior", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 2, Inteligence: 10, Wisdom: 8, Influence: 0}}
         ]
     },
     //Erkref
