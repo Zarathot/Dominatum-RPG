@@ -9,7 +9,7 @@
 //  Some Kindoms and Land's can become be characterist of culture then character and can give Buff or Nerff on they.
 //  Like: A Human Egipcious can go to north. But they will got a D6 less then Stamina and a d4 less in Dex.
 
-import {Atributes} from "./Atributes";
+import {Attributes} from "./Atributes";
 
 type SubSpecies = { 
     SubEspecies : string;
