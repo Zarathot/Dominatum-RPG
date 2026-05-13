@@ -22,7 +22,7 @@ type Attributes = {
 
 type SubSpecies = { 
     
-    SubEspecies : string[];
+    SubEspecies : string;
 
     Modifiers?: Partial<Attributes>;
 
@@ -208,11 +208,11 @@ const species: Species[] = [
 
 const BASE_ATRIBUTES: Attributes = {
 
-    Strengh: 10,
-    Dexterity: 10,
-    Constitution: 10,
-    Inteligence: 10,
-    Wisdom: 10,
-    Influence: 10
+    Strengh : 10,
+    Dexterity : 10,
+    Constitution : 10,
+    Inteligence : 10,
+    Wisdom : 10,
+    Influence : 10
 
 };
