@@ -93,20 +93,20 @@ const species: Species[] = [
     {
         Especies: "Costrum",
         SubSpecies:[
-            {SubEspecies : "Marchtum'Mertalum", Modifiers : {Strengh: 12, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Marchtum'Rochus", Modifiers : {Strengh: 10, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Marchtum'FolkenFlash", Modifiers : {Strengh: 4, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Marchtum'Carnai", Modifiers : {Strengh: 4, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Marchtum'IntraCarnai", Modifiers : {Strengh: 8, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Marchtum'Runus", Modifiers : {Strengh: -2, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'Rochus", Modifiers : {Strengh: 12, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'Fux", Modifiers : {Strengh: 12, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'CarnaiLix", Modifiers : {Strengh: 10, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'AquaLix", Modifiers : {Strengh: 8, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'Runus", Modifiers : {Strengh: -2, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'Tierpus", Modifiers : {Strengh: 10, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'EirFux", Modifiers : {Strengh: 12, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "Nier'Purifax", Modifiers : {Strengh: 12, Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+            {SubEspecies : "Marchtum'Mertalum", Modifiers : {Strengh: 12, Dexterity: 0, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Marchtum'Rochus", Modifiers : {Strengh: 10, Dexterity: 0, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Marchtum'FolkenFlash", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Marchtum'Carnai", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Marchtum'IntraCarnai", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Marchtum'Runus", Modifiers : {Strengh: -2, Dexterity: 8, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'Rochus", Modifiers : {Strengh: 12, Dexterity: 0, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'Fux", Modifiers : {Strengh: 12, Dexterity: 10, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'CarnaiLix", Modifiers : {Strengh: 10, Dexterity: 12, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'AquaLix", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'Runus", Modifiers : {Strengh: -2, Dexterity: 12, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'Tierpus", Modifiers : {Strengh: 10, Dexterity: 10, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'EirFux", Modifiers : {Strengh: 12, Dexterity: 10, Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Nier'Purifax", Modifiers : {Strengh: 12, Dexterity: 8, Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     },
     //Avir'Humai
