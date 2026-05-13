@@ -28,9 +28,9 @@ const species: Species[] = [
     {
         Especies: "Humano",
         SubSpecies: [
-            {SubEspecies : "Imperium", Modifiers : {Strengh:2, Dexterity:10, Constitution:6,Inteligence:-2,Wisdom:8,Influence:6}},
-            {SubEspecies : "Egipscio", Modifiers: {Strengh}},
-            {SubEspecies : "Costeiro"},
+            {SubEspecies : "Imperium", Modifiers : {Strengh: 2, Dexterity: 10, Constitution: 6,Inteligence: -2, Wisdom: 8, Influence: 6}},
+            {SubEspecies : "Egipscio", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 4, Inteligence: 10, Wisdom: -2, Influence: 4}},
+            {SubEspecies : "Costeiro", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 8, Inteligence: 0, Wisdom: 6, Influence: 2}},
             {SubEspecies : "Nortenho"},
             {SubEspecies : "Superior"}
         ]
