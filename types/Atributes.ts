@@ -1,4 +1,4 @@
-type Attributes = {
+export type Attributes = {
     Strengh : number;
     Dexterity : number;
     Constitution : number;
@@ -6,6 +6,7 @@ type Attributes = {
     Wisdom: number;
     Influence: number;
 };
+
 
 const BASE_ATRIBUTES: Attributes = {
 
