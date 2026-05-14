@@ -233,21 +233,29 @@ const species: Species[] = [
     {
         Especies: "Orkayn",
         SubSpecies: [
-            {SubEspecies : "Gora"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     },
     //Vampyrium
     {
         Especies: "Vampyrium",
         SubSpecies: [
-            {SubEspecies : "Tundrai"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
         ]
     },
     //SkrinkyShipa
     {
         Especies: "SkrinkyShipa",
         SubSpecies: [
-            {SubEspecies : "Arcana"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     }
 ];
