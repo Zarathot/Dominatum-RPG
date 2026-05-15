@@ -231,12 +231,12 @@ const species: Species[] = [
     },
     //Konchunigen
     {
-        Especies: "Konchunigen",
+        Especies: "Konchūningen",
         SubSpecies: [
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+             {SubEspecies : "Tokojirami", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: 4, Inteligence: 6, Wisdom: 6, Influence: -2}},
+             {SubEspecies : "Kabutomushi", Modifiers : {Strengh: 8, Dexterity: 2, Constitution: 6, Inteligence: 4, Wisdom: 4, Influence: 2}},
+             {SubEspecies : "Supaidā", Modifiers : {Strengh: 2, Dexterity: 4, Constitution: 2, Inteligence: 8, Wisdom: 6, Influence: 6}},
+             {SubEspecies : "Kamakiri", Modifiers : {Strengh: 6, Dexterity: 8, Constitution:6 , Inteligence: 4, Wisdom: 4, Influence: 10}}
         ]
     },
     //Orkayn
