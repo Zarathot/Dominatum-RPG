@@ -1,5 +1,11 @@
 import {Attributes} from "./Atributes";
+import { Species, SubSpecies } from "./Species";
 
-type Ficha{};
+type Ficha = {
 
-const Ficha{};
+    Name: string;
+    LV: number;
+    Race: Species;
+    SubRace: SubSpecies;
+    Atributes:Attributes;
+};
