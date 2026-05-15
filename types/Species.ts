@@ -113,16 +113,24 @@ const species: Species[] = [
     {
         Especies: "Avir'Humai",
         SubSpecies:[
+<<<<<<< HEAD
             {SubEspecies : "Águia", Modifiers : {Strengh: 8, Dexterity: 2, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 8}},
             {SubEspecies : "Coruja", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 6}},
             {SubEspecies : "Harpia", Modifiers : {Strengh: 10, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 4, Influence: 6}},
             {SubEspecies : "Corvo", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 6, Inteligence: 10, Wisdom: 8, Influence: 2}}
+=======
+            {SubEspecies : "Águia", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Coruja", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Harpia", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "Corvo", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+>>>>>>> 66dcdb4a6b2a62a02243e7023d7f03016ff14b25
         ]
     },
     //Sombrae
     {
         Especies: "Sombrae",
         SubSpecies:[
+<<<<<<< HEAD
             {SubEspecies : "Infamous Prergaythus", Modifiers : {Strengh: 4, Dexterity: 0, Constitution: 10, Inteligence: 10, Wisdom: 10, Influence: 8}},
             {SubEspecies : "Infamous Gulaivos", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 10, Inteligence: 4, Wisdom: 6, Influence: 8}},
             {SubEspecies : "Infamous Inverghus", Modifiers : {Strengh: 2, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 10}},
@@ -134,23 +142,45 @@ const species: Species[] = [
             {SubEspecies : "Espectral", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
             {SubEspecies : "Abismal", Modifiers : {Strengh: 12, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 4, Influence: 4}},
             
+=======
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+>>>>>>> 66dcdb4a6b2a62a02243e7023d7f03016ff14b25
         ]
     },
     //Ilumminae
     {
         Especies: "Ilumminae",
         SubSpecies:[
+<<<<<<< HEAD
             {SubEspecies : "Angelicos", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 8}},
             {SubEspecies : "Exsocthus", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 2, Inteligence: 2, Wisdom: 4, Influence: 0}},
             {SubEspecies : "Luminais", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 8}},
             {SubEspecies : "Guardurys", Modifiers : {Strengh: 8, Dexterity: 4, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8}},
             {SubEspecies : "Caido", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
+=======
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+>>>>>>> 66dcdb4a6b2a62a02243e7023d7f03016ff14b25
         ]
     },
     //Deidae
     {
         Especies: "Deidae",
         SubSpecies: [
+<<<<<<< HEAD
             {SubEspecies : "Fierthus", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 2, Inteligence: 8, Wisdom: 6, Influence: 2}},
             {SubEspecies : "Aquathus", Modifiers : {Strengh: 2, Dexterity: 6, Constitution: 2, Inteligence: 6, Wisdom: 8, Influence: 6}},
             {SubEspecies : "Rokthus", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 8, Inteligence: 2, Wisdom: 2, Influence: 6}},
@@ -158,27 +188,70 @@ const species: Species[] = [
             {SubEspecies : "Tempesthus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 4, Inteligence: 8, Wisdom: 4, Influence: 0}},
             {SubEspecies : "Lumithus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 6, Inteligence: 4, Wisdom: 2, Influence: 8}},
             {SubEspecies : "Trevothus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 0, Influence: 2}}
+=======
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+>>>>>>> 66dcdb4a6b2a62a02243e7023d7f03016ff14b25
         ]
     },
     //DerwallMann
     {
         Especies: "DerwallMann",
         SubSpecies: [
-            {SubEspecies : "Octaivos"}
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     },
     //Ertuns
     {
         Especies: "Ertuns",
         SubSpecies: [
-            {SubEspecies : "Plantai"}
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     },
     //DragoMann
     {
         Especies: "Dragomann",
         SubSpecies: [
-            {SubEspecies : "Brand"}
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+            
         ]
     },
     //BacthuruMann
@@ -199,21 +272,29 @@ const species: Species[] = [
     {
         Especies: "Orkayn",
         SubSpecies: [
-            {SubEspecies : "Gora"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     },
     //Vampyrium
     {
         Especies: "Vampyrium",
         SubSpecies: [
-            {SubEspecies : "Tundrai"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
         ]
     },
     //SkrinkyShipa
     {
         Especies: "SkrinkyShipa",
         SubSpecies: [
-            {SubEspecies : "Arcana"}
+             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+ {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
         ]
     }
 ];
