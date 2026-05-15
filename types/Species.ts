@@ -243,20 +243,19 @@ const species: Species[] = [
     {
         Especies: "Orkayn",
         SubSpecies: [
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+             {SubEspecies : "Gora", Modifiers : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 4, Wisdom: 0, Influence: 4}},
+             {SubEspecies : "Prostoy", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 4, Inteligence: 2, Wisdom: 2, Influence: 6}},
+             {SubEspecies : "Les", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 2, Inteligence: 0, Wisdom: 6, Influence: 2}},
+             {SubEspecies : "More", Modifiers : {Strengh: 8, Dexterity: 4, Constitution: 4, Inteligence: 6, Wisdom: 4, Influence: 4}}
         ]
     },
     //Vampyrium
     {
         Especies: "Vampyrium",
         SubSpecies: [
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
+             {SubEspecies : "Egiptus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 0}},
+             {SubEspecies : "Tundrai", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 10, Influence: 4}},
+             {SubEspecies : "Efolus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 2, Wisdom: 4, Influence: 6}}
         ]
     },
     //SkrinkyShipa
