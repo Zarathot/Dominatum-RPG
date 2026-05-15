@@ -262,9 +262,9 @@ const species: Species[] = [
     {
         Especies: "SkrinkyShipa",
         SubSpecies: [
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-             {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+             {SubEspecies : "Arcana", Modifiers : {Strengh: 4, Dexterity: 2, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 0}},
+             {SubEspecies : "Saguinai", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 4, Wisdom: 4, Influence: 0}},
+             {SubEspecies : "Infamus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 4, Wisdom: 2, Influence: 0}}
         ]
     }
 ];
