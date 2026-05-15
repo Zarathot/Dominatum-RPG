@@ -185,10 +185,10 @@ const species: Species[] = [
     {
         Especies: "Ertuns",
         SubSpecies: [
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+            {SubEspecies : "Florestai", Modifiers : {Strengh: 12, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 18}},
+            {SubEspecies : "Montai", Modifiers : {Strengh: 14, Dexterity: 6, Constitution: 12, Inteligence: 8, Wisdom: 4, Influence: 16}},
+            {SubEspecies : "Desertai", Modifiers : {Strengh: 8, Dexterity: 16, Constitution: 6, Inteligence: 12, Wisdom: 18, Influence: 8}},
+            {SubEspecies : "Plantai", Modifiers : {Strengh: 6, Dexterity: 12, Constitution: 6, Inteligence: 10, Wisdom: 12, Influence: 14}}
         ]
     },
     //DragoMann
