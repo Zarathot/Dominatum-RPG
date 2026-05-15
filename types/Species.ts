@@ -169,16 +169,16 @@ const species: Species[] = [
     {
         Especies: "DerwallMann",
         SubSpecies: [
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+            {SubEspecies : "Octavios", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 8, Influence: 4}},
+            {SubEspecies : "Tuberus Brachios", Modifiers : {Strengh: 10, Dexterity: 1, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 6}},
+            {SubEspecies : "Tuberus Tigros", Modifiers : {Strengh: 8, Dexterity: 5, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 4}},
+            {SubEspecies : "Tuberus Marchos", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 6, Inteligence: 10, Wisdom: 4, Influence: 6}},
+            {SubEspecies : "Tuberus Blachios", Modifiers : {Strengh: 4, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 10}},
+            {SubEspecies : "Lamprus", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 4, Inteligence: 8, Wisdom: 6, Influence: 8}},
+            {SubEspecies : "Aquavivai", Modifiers : {Strengh: 8, Dexterity: 10, Constitution: 2, Inteligence: 6, Wisdom: 8, Influence: 6}},
+            {SubEspecies : "Cruthus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 10, Inteligence: 6, Wisdom: 6, Influence: 4}},
+            {SubEspecies : "Pirainthus", Modifiers : {Strengh: 6, Dexterity: 10, Constitution: 4, Inteligence: 8, Wisdom: 4, Influence: 8}},
+            {SubEspecies : "Pirarunthus", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 8, Inteligence: 4, Wisdom: 8, Influence: 2}}
         ]
     },
     //Ertuns
