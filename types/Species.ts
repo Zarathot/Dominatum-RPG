@@ -11,13 +11,13 @@
 
 import {Attributes} from "./Atributes";
 
-type SubSpecies = { 
+export type SubSpecies = { 
     SubEspecies : string;
     Modifiers?: Partial<Attributes>;
     allowedCultures?: string[];
 };
 
-type Species = { 
+export type Species = { 
     Especies : string;
     SubSpecies?: SubSpecies[];
     Modifiers?: Partial<Attributes>;
