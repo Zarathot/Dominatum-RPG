@@ -1,11 +1,11 @@
 //  Species Area: That's values can be used after for defination of type creature the player is.
 //  Species and SubSpecies can be mixed with other's.
 //  When the player used that's caracterist: they need roll a d100.
-//  the Higher's number it's the domain species, the lass number it's the ressecive specie (how's be the "more week gene").
-//  The last gene will define what and which characterist of that's specie they got.
-//  The only excepition is: "Wollmann" will got the recessive specie for the humanoid form. 
 //  And the "Skrinshippa" don't has a ressesive specie (they can turn in this species at beginne).
+//  The last gene will define what and which characterist of that's specie they got.
 //  When a player create a Character: they can choise witch city and kindom they come (Will depend of they BG)
+//  the Higher's number it's the domain species, the lass number it's the ressecive specie (how's be the "more week gene").
+//  The only excepition is: "Wollmann" will got the recessive specie for the humanoid form. 
 //  Some Kindoms and Land's can become be characterist of culture then character and can give Buff or Nerff on they.
 //  Like: A Human Egipcious can go to north. But they will got a D6 less then Stamina and a d4 less in Dex.
 
@@ -222,11 +222,11 @@ const species: Species[] = [
     },
     //BacthuruMann
     {
-        Especies: "BacthuruMann",
+        Especies: "BäcthuruMann",
         SubSpecies: [
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }},
-            {SubEspecies : "", Modifiers : {Strengh: , Dexterity: , Constitution: , Inteligence: , Wisdom: , Influence: }}
+            {SubEspecies : "Vounó", Modifiers : {Strengh: 16, Dexterity: 8, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 6}},
+            {SubEspecies : "Pediáda", Modifiers : {Strengh: 8, Dexterity: 18, Constitution: 6, Inteligence: 6, Wisdom: 6, Influence: 6}},
+            {SubEspecies : "Dásos", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 0, Inteligence: 18, Wisdom: 16, Influence: 4}}
         ]
     },
     //Konchunigen
