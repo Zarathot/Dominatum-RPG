@@ -38,4 +38,46 @@ This project is being used to practice:
 
 Isaque Nóbrega Marques
 
-Engineering Software Student
+Software Engineering Student
+
+=====================🇺🇸↑ / 🇧🇷↓=====================
+
+# Dominatum RPG
+
+Sistema de gerenciamento de personagens e informações para o sistema de RPG Dominatum.
+
+## Sobre o Projeto
+
+Dominatum RPG é um projeto pessoal desenvolvido para auxiliar jogadores e mestres na organização de personagens, atributos, raças, classes e progressão dentro do sistema de RPG Dominatum.
+
+O projeto está sendo desenvolvido como forma de aprendizado e prática de desenvolvimento de software, modelagem de dados e programação.
+
+## Tecnologias
+
+- TypeScript
+- Git
+- GitHub
+
+## Funcionalidades Planejadas
+
+- Cadastro de personagens
+- Sistema de atributos
+- Sistema de raças
+- Sistema de classes
+- Modificadores raciais
+- Progressão de nível
+- Gerenciamento de jogadores
+
+## Objetivos de Aprendizado
+
+Este projeto está sendo utilizado para desenvolver conhecimentos em:
+
+- Programação Orientada a Objetos
+- Modelagem de Dados
+- Estruturas de Dados
+- TypeScript
+- Versionamento com Git e GitHub
+
+## Autor
+
+Isaque Nóbrega Marques
