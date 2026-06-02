@@ -1,3 +1,5 @@
+# 🇺🇸 English Version
+
 # Dominatum RPG
 
 A role-playing game character management system developed as a personal software engineering project.
@@ -40,7 +42,9 @@ Isaque Nóbrega Marques
 
 Software Engineering Student
 
-=====================🇺🇸↑ / 🇧🇷↓=====================
+---
+
+# 🇧🇷 Versão em Português
 
 # Dominatum RPG
 
