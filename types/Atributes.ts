@@ -17,9 +17,3 @@ const BASE_ATRIBUTES: Attributes = {
     Wisdom : 10,
     Influence : 10
 };
-
-const User_Character: BASE_ATRIBUTES = {
-
-    USR_CHAR_STRG: BASE_ATRIBUTES + Species_Atributes - 10 / 2;
-    
-};
