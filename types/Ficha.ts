@@ -9,3 +9,5 @@ type Ficha = {
     Atributes:Attributes;
     Player_Atributes: number;
 };
+
+const Ficha [Attributes.Strengh]= [ Attributes.Strengh + Species ]; 
