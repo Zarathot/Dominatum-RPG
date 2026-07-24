@@ -64,6 +64,9 @@ O projeto está sendo desenvolvido como forma de aprendizado e prática de desen
 - TypeScript
 - Git
 - GitHub
+- HTML
+- CSS
+- BD (provavelmente)
 
 ## Funcionalidades Planejadas
 
