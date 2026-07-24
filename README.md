@@ -15,6 +15,9 @@ This project is being developed to improve my skills in software engineering, Ty
 - TypeScript
 - Git
 - GitHub
+- HTML
+- CSS
+- BD (probaly)
 
 ## Planned Features
 
