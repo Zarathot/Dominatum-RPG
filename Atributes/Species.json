@@ -1,246 +1,244 @@
-    // Humanos
+[ 
     {
-        Especies: "Humano",
-        SubSpecies: [
-            {"Imperium" : {Strengh: 2, Dexterity: 10, Constitution: 6,Inteligence: -2, Wisdom: 8, Influence: 6}},
-            {"Egipscio" : {Strengh: 8, Dexterity: 6, Constitution: 4, Inteligence: 10, Wisdom: -2, Influence: 4}},
-            {"Costeiro" : {Strengh: 4, Dexterity: 10, Constitution: 8, Inteligence: 0, Wisdom: 6, Influence: 2}},
-            {"Nortenho" : {Strengh: 10, Dexterity: 4, Constitution: 6, Inteligence: 0, Wisdom: 2, Influence: 8}},
-            {"Superior" : {Strengh: 4, Dexterity: 6, Constitution: 2, Inteligence: 10, Wisdom: 8, Influence: 0}}
+        "Especies": "Humano",
+        "SubSpecies": 
+        [
+            {"Imperium" : {"Strength" : 2, "Dexterity" : 10, "Constitution": 6, "Inteligence" : -2, "Wisdom": 8, "Influence": 6}},
+            {"Egipscio" : {"Strength" : 8, "Dexterity" : 6, "Constitution": 4, "Inteligence" : 10, "Wisdom": -2, "Influence": 4}},
+            {"Costeiro" : {"Strength" : 4, "Dexterity" : 10, "Constitution" : 8, "Inteligence" : 0, "Wisdom": 6, "Influence" : 2}},
+            {"Nortenho" : {"Strength" : 10, "Dexterity" : 4, "Constitution" : 6, "Inteligence" : 0, "Wisdom": 2, "Influence": 8}},
+            {"Superior" : {"Strength" : 4, "Dexterity" : 6, "Constitution" : 2, "Inteligence" : 10, "Wisdom" : 8, "Influence": 0}}
         ]
     },
-    //Erkref
     {    
-        Especies: "Erkref",
-        SubSpecies: [
-            {"Alticimo" : {Strengh: 6, Dexterity: 2, Constitution: 4, Inteligence: 0, Wisdom: 0, Influence: 10}},
-            {"Florestal" : {Strengh: 8, Dexterity: 6, Constitution: -2, Inteligence: 4, Wisdom: 6, Influence: 6}},
-            {"Cavernoso" : {Strengh: 10, Dexterity: 2, Constitution: 4, Inteligence: 6, Wisdom: 2, Influence: 0}}
+        "Especies": "Erkref",
+        "SubSpecies": 
+        [
+            {"Alticimo" : {"Strength": 6, "Dexterity": 2, "Constitution": 4, "Inteligence": 0, "Wisdom": 0, "Influence": 10}},
+            {"Florestal" : {"Strength": 8, "Dexterity": 6, "Constitution": -2, "Inteligence": 4, "Wisdom": 6, "Influence": 6}},
+            {"Cavernoso" : {"Strength": 10, "Dexterity": 2, "Constitution": 4, "Inteligence": 6, "Wisdom": 2, "Influence": 0}}
         ]
     },
-    //UnterMann
+     
     {
-        Especies : "UnterMann",
-        SubSpecies: [
-            {"Steam" : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}},
-            {"Hextec" : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}},
-            {"Tesla" : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}},
-            {"Nuclear" : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}},
-            {"Solar" : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
-            {"Vulcan" : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
+        "Especies" : "UnterMann",
+        "SubSpecies": 
+        [
+            {"Steam" : {"Strength": 4, "Dexterity": 8, "Constitution": 8, "Inteligence": 10, "Wisdom": 6, "Influence": 4}},
+            {"Hextec" : {"Strength": 4, "Dexterity": 6, "Constitution": 8, "Inteligence": 10, "Wisdom": 2, "Influence": 10}},
+            {"Tesla" : {"Strength": 0, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 10, "Influence": 8}},
+            {"Nuclear" : {"Strength": 10, "Dexterity": 2, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 4}},
+            {"Solar" : {"Strength": 4, "Dexterity": 10, "Constitution": 0, "Inteligence": 10, "Wisdom": 8, "Influence": 8}},
+            {"Vulcan" : {"Strength": 6, "Dexterity": 4, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 6}}
         ]
     },
-    //KrunsterMann
+     
     {
-        Especies: "KrunsterMann",
-        SubSpecies: [
-            {"Motanhoso" : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8 }},
-            {"Pantanes" : {Strengh: 8, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 8, Influence: 10 }},
-            {"Maritmo" : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 8, Wisdom: 8, Influence: 6 }},
-            {"Serpentai" : {Strengh: 6, Dexterity: 12, Constitution: 2, Inteligence: 0, Wisdom: 4, Influence: -2 }},
+        "Especies": "KrunsterMann",
+        "SubSpecies": 
+        [
+            {"Motanhoso" : {"Strength": 10, "Dexterity": 8, "Constitution": 10, "Inteligence": 6, "Wisdom": 8, "Influence": 8 }},
+            {"Pantanes" : {"Strength": 8, "Dexterity": 8, "Constitution": 8, "Inteligence": 8, "Wisdom": 8, "Influence": 10 }},
+            {"Maritmo" : {"Strength": 10, "Dexterity": 8, "Constitution": 10, "Inteligence": 8, "Wisdom": 8, "Influence": 6 }},
+            {"Serpentai" : {"Strength": 6, "Dexterity": 12, "Constitution": 2, "Inteligence": 0, "Wisdom": 4, "Influence": -2 }}
         ]
     },
-    //WollMann
+     
     {
-        Especies: "WollMann":
-        {
-        SubSpecies: [
-                {"Bestialys" : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 6}},
-                {"Agilitys" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
-                {"Erghtipyos" : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 10}},
-                {"Mares" : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
-                {"Florectus" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
-                {"Superium" : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 4, Wisdom: 6, Influence: 8}},
-                {"Puro" : {Strengh: 6, Dexterity: 0, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 4}},
-                {"Cidadenho" : {Strengh: 4, Dexterity: 8, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 8}}
+        "Especies": "WollMann",
+        "SubSpecies": 
+        [
+                {"Bestialys" : {"Strength": 8, "Dexterity": 6, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 6}},
+                {"Agilitys" : {"Strength": 6, "Dexterity": 8, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 8}},
+                {"Erghtipyos" : {"Strength": 6, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 10}},
+                {"Mares" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 8}},
+                {"Florectus" : {"Strength": 6, "Dexterity": 8, "Constitution": 8, "Inteligence": 2, "Wisdom": 8, "Influence": 8}},
+                {"Superium" : {"Strength": 8, "Dexterity": 4, "Constitution": 6, "Inteligence": 4, "Wisdom": 6, "Influence": 8}},
+                {"Puro" : {"Strength": 6, "Dexterity": 0, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 4}},
+                {"Cidadenho" : {"Strength": 4, "Dexterity": 8, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 8}}
             ]
-        }
     },
-    //NeekshMann
     {
-        Especies: "NeekshMann",
-        SubSpecies:[
-            {SubEspecies : "Leopar", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 4, Inteligence: 6, Wisdom: 8, Influence: 10}},
-            {SubEspecies : "Pyuman", Modifiers : {Strengh: 10, Dexterity: 6, Constitution: 10, Inteligence: 6, Wisdom: 6, Influence: 4}},
-            {SubEspecies : "Tigrux", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: -2, Wisdom: 4, Influence: 6}}
+        "Especies": "NeekshMann",
+        "SubSpecies":
+        [
+            {"Leopar" : {"Strength": 4, "Dexterity": 8, "Constitution": 4, "Inteligence": 6, "Wisdom": 8, "Influence": 10}},
+            {"Pyuman" : {"Strength": 10, "Dexterity": 6, "Constitution": 10, "Inteligence": 6, "Wisdom": 6, "Influence": 4}},
+            {"Tigrux" : {"Strength" : 8, "Dexterity": 6, "Constitution" : 8, "Inteligence" : -2, "Wisdom" : 4, "Influence" : 6}}
         ]
     },
-    //Costrum
     {
-        Especies: "Costrum",
-        SubSpecies:[
-            {SubEspecies : "Marchtum'Mertalum", Modifiers : {Strengh: 12, Dexterity: 0, Constitution: 10, Inteligence: 0, Wisdom: 2, Influence: 6}},
-            {SubEspecies : "Marchtum'Rochus", Modifiers : {Strengh: 10, Dexterity: 0, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 0}},
-            {SubEspecies : "Marchtum'FolkenFlash", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 0}},
-            {SubEspecies : "Marchtum'Carnai", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 8, Influence: -4}},
-            {SubEspecies : "Marchtum'IntraCarnai", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 0, Inteligence: 4, Wisdom: 6, Influence: 6}},
-            {SubEspecies : "Marchtum'Runus", Modifiers : {Strengh: -2, Dexterity: 8, Constitution: -2, Inteligence: 10, Wisdom: 10, Influence: 6}},
-            {SubEspecies : "Nier'Rochus", Modifiers : {Strengh: 12, Dexterity: 0, Constitution: 10, Inteligence: 6, Wisdom: 6, Influence: 6}},
-            {SubEspecies : "Nier'Fux", Modifiers : {Strengh: 12, Dexterity: 10, Constitution: 8, Inteligence: 4, Wisdom: 4, Influence: 2}},
-            {SubEspecies : "Nier'CarnaiLix", Modifiers : {Strengh: 10, Dexterity: 12, Constitution: 8, Inteligence: 22, Wisdom: 6, Influence: 2}},
-            {SubEspecies : "Nier'AquaLix", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 4, Influence: 6}},
-            {SubEspecies : "Nier'Runus", Modifiers : {Strengh: -2, Dexterity: 12, Constitution: -2, Inteligence: 12, Wisdom: 12, Influence: 8}},
-            {SubEspecies : "Nier'Tierpus", Modifiers : {Strengh: 10, Dexterity: 10, Constitution: -4, Inteligence: 10, Wisdom: 8, Influence: 6}},
-            {SubEspecies : "Nier'EirFux", Modifiers : {Strengh: 12, Dexterity: 10, Constitution: -4, Inteligence: 8, Wisdom: 10, Influence: 4}},
-            {SubEspecies : "Nier'Purifax", Modifiers : {Strengh: 12, Dexterity: 8, Constitution: 2, Inteligence: 6, Wisdom: 8, Influence: 4}}
+        "Especies": "Costrum",
+        "SubSpecies":[
+            {"Marchtum'Mertalum" : {"Strength": 12, "Dexterity": 0, "Constitution": 10, "Inteligence": 0, "Wisdom": 2, "Influence": 6}},
+            {"Marchtum'Rochus" : {"Strength": 10, "Dexterity": 0, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 0}},
+            {"Marchtum'FolkenFlash" : {"Strength": 4, "Dexterity": 6, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 0}},
+            {"Marchtum'Carnai" : {"Strength": 4, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 8, "Influence": -4}},
+            {"Marchtum'IntraCarnai" : {"Strength": 8, "Dexterity": 6, "Constitution": 0, "Inteligence": 4, "Wisdom": 6, "Influence": 6}},
+            {"Marchtum'Runus" : {"Strength": -2, "Dexterity": 8, "Constitution": -2, "Inteligence": 10, "Wisdom": 10, "Influence": 6}},
+            {"Nier'Rochus" : {"Strength": 12, "Dexterity": 0, "Constitution": 10, "Inteligence": 6, "Wisdom": 6, "Influence": 6}},
+            {"Nier'Fux" : {"Strength": 12, "Dexterity": 10, "Constitution": 8, "Inteligence": 4, "Wisdom": 4, "Influence": 2}},
+            {"Nier'CarnaiLix" : {"Strength": 10, "Dexterity": 12, "Constitution": 8, "Inteligence": 22, "Wisdom": 6, "Influence": 2}},
+            {"Nier'AquaLix" : {"Strength": 8, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 4, "Influence": 6}},
+            {"Nier'Runus" : {"Strength": -2, "Dexterity": 12, "Constitution": -2, "Inteligence": 12, "Wisdom": 12, "Influence": 8}},
+            {"Nier'Tierpus" : {"Strength": 10, "Dexterity": 10, "Constitution": -4, "Inteligence": 10, "Wisdom": 8, "Influence": 6}},
+            {"Nier'EirFux" : {"Strength": 12, "Dexterity": 10, "Constitution": -4, "Inteligence": 8, "Wisdom": 10, "Influence": 4}},
+            {"Nier'Purifax" : {"Strength": 12, "Dexterity": 8, "Constitution": 2, "Inteligence": 6, "Wisdom": 8, "Influence": 4}}
         ]
     },
-    //Avir'Humai
     {
-        Especies: "Avir'Humai",
-        SubSpecies:[
+        "Especies": "Avir'Humai",
+        "SubSpecies":[
 
-            {SubEspecies : "Águia", Modifiers : {Strengh: 8, Dexterity: 2, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 8}},
-            {SubEspecies : "Coruja", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 6}},
-            {SubEspecies : "Harpia", Modifiers : {Strengh: 10, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 4, Influence: 6}},
-            {SubEspecies : "Corvo", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 6, Inteligence: 10, Wisdom: 8, Influence: 2}}
+            {"Aguia" : {"Strength": 8, "Dexterity": 2, "Constitution": 8, "Inteligence": 6, "Wisdom": 8, "Influence": 8}},
+            {"Coruja" : {"Strength": 6, "Dexterity": 6, "Constitution": 8, "Inteligence": 6, "Wisdom": 8, "Influence": 6}},
+            {"Harpia" : {"Strength": 10, "Dexterity": 6, "Constitution": 8, "Inteligence": 6, "Wisdom": 4, "Influence": 6}},
+            {"Corvo" : {"Strength": 4, "Dexterity": 10, "Constitution": 6, "Inteligence": 10, "Wisdom": 8, "Influence": 2}}
 
         ]
     },
-    //Sombrae
     {
-        Especies: "Sombrae",
-        SubSpecies:[
+        "Especies": "Sombrae",
+        "SubSpecies":[
 
-            {SubEspecies : "Infamous Prergaythus", Modifiers : {Strengh: 4, Dexterity: 0, Constitution: 10, Inteligence: 10, Wisdom: 10, Influence: 8}},
-            {SubEspecies : "Infamous Gulaivos", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 10, Inteligence: 4, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Infamous Inverghus", Modifiers : {Strengh: 2, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 10}},
-            {SubEspecies : "Infamous Orgaithus", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: 8, Inteligence: 4, Wisdom: 4, Influence: 8}},
-            {SubEspecies : "Infamous Garnarthus", Modifiers : {Strengh: 6, Dexterity: 10, Constitution: 6, Inteligence: 4, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Infamous Luxus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Infamous Irai", Modifiers : {Strengh: 10, Dexterity: 10, Constitution: 6, Inteligence: 4, Wisdom: 2, Influence: 8}},
-            {SubEspecies : "Acendido", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 8}},
-            {SubEspecies : "Espectral", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
-            {SubEspecies : "Abismal", Modifiers : {Strengh: 12, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 4, Influence: 4}},
+            {"Infamous Prergaythus" : {"Strength": 4, "Dexterity": 0, "Constitution": 10, "Inteligence": 10, "Wisdom": 10, "Influence": 8}},
+            {"Infamous Gulaivos" : {"Strength": 4, "Dexterity": 8, "Constitution": 10, "Inteligence": 4, "Wisdom": 6, "Influence": 8}},
+            {"Infamous Inverghus" : {"Strength": 2, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 10}},
+            {"Infamous Orgaithus" : {"Strength": 8, "Dexterity": 8, "Constitution": 8, "Inteligence": 4, "Wisdom": 4, "Influence": 8}},
+            {"Infamous Garnarthus" : {"Strength": 6, "Dexterity": 10, "Constitution": 6, "Inteligence": 4, "Wisdom": 6, "Influence": 8}},
+            {"Infamous Luxus" : {"Strength": 4, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 6, "Influence": 8}},
+            {"Infamous Irai" : {"Strength": 10, "Dexterity": 10, "Constitution": 6, "Inteligence": 4, "Wisdom": 2, "Influence": 8}},
+            {"Acendido" : {"Strength": 6, "Dexterity": 4, "Constitution": 8, "Inteligence": 6, "Wisdom": 8, "Influence": 8}},
+            {"Espectral" : {"Strength": 10, "Dexterity": 8, "Constitution": 0, "Inteligence": 10, "Wisdom": 8, "Influence": 8}},
+            {"Abismal" : {"Strength": 12, "Dexterity": 6, "Constitution": 8, "Inteligence": 6, "Wisdom": 4, "Influence": 4}}
             
         ]
     },
-    //Ilumminae
     {
-        Especies: "Ilumminae",
-        SubSpecies:[
+        "Especies": "Ilumminae",
+        "SubSpecies":
+        [
 
-            {SubEspecies : "Angelicos", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Exsocthus", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 2, Inteligence: 2, Wisdom: 4, Influence: 0}},
-            {SubEspecies : "Luminais", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Guardurys", Modifiers : {Strengh: 8, Dexterity: 4, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8}},
-            {SubEspecies : "Caido", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
+            {"Angelicos" : {"Strength": 4, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 8}},
+            {"Exsocthus" : {"Strength": 6, "Dexterity": 8, "Constitution": 2, "Inteligence": 2, "Wisdom": 4, "Influence": 0}},
+            {"Luminais" : {"Strength": 4, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 8}},
+            {"Guardurys" : {"Strength": 8, "Dexterity": 4, "Constitution": 10, "Inteligence": 6, "Wisdom": 8, "Influence": 8}},
+            {"Caido" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 2, "Wisdom": 8, "Influence": 8}}
         ]
     },
-    //Deidae
     {
-        Especies: "Deidae",
-        SubSpecies: [
-
-            {SubEspecies : "Fierthus", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 2, Inteligence: 8, Wisdom: 6, Influence: 2}},
-            {SubEspecies : "Aquathus", Modifiers : {Strengh: 2, Dexterity: 6, Constitution: 2, Inteligence: 6, Wisdom: 8, Influence: 6}},
-            {SubEspecies : "Rokthus", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 8, Inteligence: 2, Wisdom: 2, Influence: 6}},
-            {SubEspecies : "Earthus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 0, Inteligence: 8, Wisdom: 8, Influence: 4}},
-            {SubEspecies : "Tempesthus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 4, Inteligence: 8, Wisdom: 4, Influence: 0}},
-            {SubEspecies : "Lumithus", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 6, Inteligence: 4, Wisdom: 2, Influence: 8}},
-            {SubEspecies : "Trevothus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 0, Influence: 2}}
+        "Especies": "Deidae",
+        "SubSpecies": 
+        [
+            {"Fierthus" : {"Strength": 6, "Dexterity": 6, "Constitution": 2, "Inteligence": 8, "Wisdom": 6, "Influence": 2}},
+            {"Aquathus" : {"Strength": 2, "Dexterity": 6, "Constitution": 2, "Inteligence": 6, "Wisdom": 8, "Influence": 6}},
+            {"Rokthus" : {"Strength": 10, "Dexterity": 2, "Constitution": 8, "Inteligence": 2, "Wisdom": 2, "Influence": 6}},
+            {"Earthus" : {"Strength": 4, "Dexterity": 6, "Constitution": 0, "Inteligence": 8, "Wisdom": 8, "Influence": 4}},
+            {"Tempesthus" : {"Strength": 8, "Dexterity": 6, "Constitution": 4, "Inteligence": 8, "Wisdom": 4, "Influence": 0}},
+            {"Lumithus" : {"Strength": 4, "Dexterity": 6, "Constitution": 6, "Inteligence": 4, "Wisdom": 2, "Influence": 8}},
+            {"Trevothus" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 6, "Wisdom": 0, "Influence": 2}}
         ]
     },
-    //DerwallMann
     {
-        Especies: "DerwallMann",
-        SubSpecies: [
-            {SubEspecies : "Octavios", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 8, Influence: 4}},
-            {SubEspecies : "Tuberus Brachios", Modifiers : {Strengh: 10, Dexterity: 1, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 6}},
-            {SubEspecies : "Tuberus Tigros", Modifiers : {Strengh: 8, Dexterity: 5, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 4}},
-            {SubEspecies : "Tuberus Marchos", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 6, Inteligence: 10, Wisdom: 4, Influence: 6}},
-            {SubEspecies : "Tuberus Blachios", Modifiers : {Strengh: 4, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 10}},
-            {SubEspecies : "Lamprus", Modifiers : {Strengh: 6, Dexterity: 8, Constitution: 4, Inteligence: 8, Wisdom: 6, Influence: 8}},
-            {SubEspecies : "Aquavivai", Modifiers : {Strengh: 8, Dexterity: 10, Constitution: 2, Inteligence: 6, Wisdom: 8, Influence: 6}},
-            {SubEspecies : "Cruthus", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: 10, Inteligence: 6, Wisdom: 6, Influence: 4}},
-            {SubEspecies : "Pirainthus", Modifiers : {Strengh: 6, Dexterity: 10, Constitution: 4, Inteligence: 8, Wisdom: 4, Influence: 8}},
-            {SubEspecies : "Pirarunthus", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 8, Inteligence: 4, Wisdom: 8, Influence: 2}}
+        "Especies": "DerwallMann",
+        "SubSpecies": 
+        [
+            {"Octavios" : {"Strength": 8, "Dexterity": 6, "Constitution": 6, "Inteligence": 8, "Wisdom": 8, "Influence": 4}},
+            {"Tuberus Brachios" : {"Strength": 10, "Dexterity": 1, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 6}},
+            {"Tuberus Tigros" : {"Strength": 8, "Dexterity": 5, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 4}},
+            {"Tuberus Marchos" : {"Strength": 6, "Dexterity": 8, "Constitution": 6, "Inteligence": 10, "Wisdom": 4, "Influence": 6}},
+            {"Tuberus Blachios" : {"Strength": 4, "Dexterity": 2, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 10}},
+            {"Lamprus" : {"Strength": 6, "Dexterity": 8, "Constitution": 4, "Inteligence": 8, "Wisdom": 6, "Influence": 8}},
+            {"Aquavivai" : {"Strength": 8, "Dexterity": 10, "Constitution": 2, "Inteligence": 6, "Wisdom": 8, "Influence": 6}},
+            {"Cruthus" : {"Strength": 8, "Dexterity": 6, "Constitution": 10, "Inteligence": 6, "Wisdom": 6, "Influence": 4}},
+            {"Pirainthus" : {"Strength": 6, "Dexterity": 10, "Constitution": 4, "Inteligence": 8, "Wisdom": 4, "Influence": 8}},
+            {"Pirarunthus" : {"Strength": 10, "Dexterity": 8, "Constitution": 8, "Inteligence": 4, "Wisdom": 8, "Influence": 2}}
         ]
     },
-    //Ertuns
     {
-        Especies: "Ertuns",
-        SubSpecies: [
-            {SubEspecies : "Florestai", Modifiers : {Strengh: 12, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 18}},
-            {SubEspecies : "Montai", Modifiers : {Strengh: 14, Dexterity: 6, Constitution: 12, Inteligence: 8, Wisdom: 4, Influence: 16}},
-            {SubEspecies : "Desertai", Modifiers : {Strengh: 8, Dexterity: 16, Constitution: 6, Inteligence: 12, Wisdom: 18, Influence: 8}},
-            {SubEspecies : "Plantai", Modifiers : {Strengh: 6, Dexterity: 12, Constitution: 6, Inteligence: 10, Wisdom: 12, Influence: 14}}
+        "Especies": "Ertuns",
+        "SubSpecies":
+        [
+            {"Florestai" : {"Strength": 12, "Dexterity": 8, "Constitution": 8, "Inteligence": 10, "Wisdom": 6, "Influence": 18}},
+            {"Montai" : {"Strength": 14, "Dexterity": 6, "Constitution": 12, "Inteligence": 8, "Wisdom": 4, "Influence": 16}},
+            {"Desertai" : {"Strength": 8, "Dexterity": 16, "Constitution": 6, "Inteligence": 12, "Wisdom": 18, "Influence": 8}},
+            {"Plantai" : {"Strength": 6, "Dexterity": 12, "Constitution": 6, "Inteligence": 10, "Wisdom": 12, "Influence": 14}}
         ]
     },
-    //DragoMann
     {
-        Especies: "Dragomann",
-        SubSpecies: [
-            {SubEspecies : "Afgrund", Modifiers : {Strengh: 10, Dexterity: 10, Constitution: 10, Inteligence: 10, Wisdom: 10, Influence: 10}},
-            {SubEspecies : "Brand", Modifiers : {Strengh: 14, Dexterity: 6, Constitution: 14, Inteligence: 4, Wisdom: 8, Influence: 4}},
-            {SubEspecies : "Vamer", Modifiers : {Strengh: 8, Dexterity: 12, Constitution: 4, Inteligence: 6, Wisdom: 8, Influence: 12}},
-            {SubEspecies : "Flammer", Modifiers : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 14, Wisdom: 14, Influence: 4}},
-            {SubEspecies : "Hav", Modifiers : {Strengh: 10, Dexterity: 14, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 2}},
-            {SubEspecies : "Flod", Modifiers : {Strengh: 6, Dexterity: 14, Constitution: 6, Inteligence: 6, Wisdom: 4, Influence: 14}},
-            {SubEspecies : "Chaiselong", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 8, Inteligence: 12, Wisdom: 12, Influence: 8}},
-            {SubEspecies : "Bjerg", Modifiers : {Strengh: 16, Dexterity: 6, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 4}},
-            {SubEspecies : "Almindelig", Modifiers : {Strengh: 8, Dexterity: 14, Constitution: 6, Inteligence: 4, Wisdom: 4, Influence: 14}},
-            {SubEspecies : "Spids", Modifiers : {Strengh: 6, Dexterity: 6, Constitution: 4, Inteligence: 16, Wisdom: 14, Influence: 4}},
-            {SubEspecies : "Vandtud", Modifiers : {Strengh: 16, Dexterity: 8, Constitution: 14, Inteligence: 4, Wisdom: 2, Influence: 6}},
-            {SubEspecies : "Vind", Modifiers : {Strengh: 8, Dexterity: 16, Constitution: 8, Inteligence: 6, Wisdom: 2, Influence: 10}},
-            {SubEspecies : "Kuling", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 4, Inteligence: 14, Wisdom: 16, Influence: 6}},
-            {SubEspecies : "Storm", Modifiers : {Strengh: 18, Dexterity: 14, Constitution: 8, Inteligence: 4, Wisdom: 2, Influence: 4}},
-            {SubEspecies : "Lyn", Modifiers : {Strengh: 6, Dexterity: 18, Constitution: 4, Inteligence: 6, Wisdom: 6, Influence: 10}},
-            {SubEspecies : "Stråle", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 4, Inteligence: 18, Wisdom: 16, Influence: 4}},
-            {SubEspecies : "Guddommelig", Modifiers : {Strengh: 18, Dexterity: 6, Constitution: 16, Inteligence: 2, Wisdom: 2, Influence: 6}},
-            {SubEspecies : "Daggry", Modifiers : {Strengh: 8, Dexterity: 18, Constitution: 6, Inteligence: 2, Wisdom: 0, Influence: 16}},
-            {SubEspecies : "Fredsstifter", Modifiers : {Strengh: 2, Dexterity: 4, Constitution: 2, Inteligence: 18, Wisdom: 18, Influence: 6}},
-            {SubEspecies : "Fortryder", Modifiers : {Strengh: 16, Dexterity: 8, Constitution: 16, Inteligence: 6, Wisdom: 4, Influence: 0}},
-            {SubEspecies : "Skygger", Modifiers : {Strengh: 8, Dexterity: 18, Constitution: 6, Inteligence: 4, Wisdom: 4, Influence: 10}},
-            {SubEspecies : "Mørk", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 0, Inteligence: 16, Wisdom: 18, Influence: 6}},
-            
+        "Especies": "Dragomann",
+        "SubSpecies":
+        [
+            {"Afgrund" : {"Strength": 10, "Dexterity": 10, "Constitution": 10, "Inteligence": 10, "Wisdom": 10, "Influence": 10}},
+            {"Brand" : {"Strength": 14, "Dexterity": 6, "Constitution": 14, "Inteligence": 4, "Wisdom": 8, "Influence": 4}},
+            {"Vamer": {"Strength": 8, "Dexterity": 12, "Constitution": 4, "Inteligence": 6, "Wisdom": 8, "Influence": 12}},
+            {"Flammer": {"Strength": 8, "Dexterity": 4, "Constitution": 6, "Inteligence": 14, "Wisdom": 14, "Influence": 4}},
+            {"Hav": {"Strength": 10, "Dexterity": 14, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 2}},
+            {"Flod": {"Strength": 6, "Dexterity": 14, "Constitution": 6, "Inteligence": 6, "Wisdom": 4, "Influence": 14}},
+            {"Chaiselong": {"Strength": 6, "Dexterity": 4, "Constitution": 8, "Inteligence": 12, "Wisdom": 12, "Influence": 8}},
+            {"Bjerg": {"Strength": 16, "Dexterity": 6, "Constitution": 10, "Inteligence": 6, "Wisdom": 8, "Influence": 4}},
+            {"Almindelig" : {"Strength": 8, "Dexterity": 14, "Constitution": 6, "Inteligence": 4, "Wisdom": 4, "Influence": 14}},
+            {"Spids" : {"Strength": 6, "Dexterity": 6, "Constitution": 4, "Inteligence": 16, "Wisdom": 14, "Influence": 4}},
+            {"Vandtud" : {"Strength": 16, "Dexterity": 8, "Constitution": 14, "Inteligence": 4, "Wisdom": 2, "Influence": 6}},
+            {"Vind" : {"Strength": 8, "Dexterity": 16, "Constitution": 8, "Inteligence": 6, "Wisdom": 2, "Influence": 10}},
+            {"Kuling" : {"Strength": 6, "Dexterity": 4, "Constitution": 4, "Inteligence": 14, "Wisdom": 16, "Influence": 6}},
+            {"Storm" : {"Strength": 18, "Dexterity": 14, "Constitution": 8, "Inteligence": 4, "Wisdom": 2, "Influence": 4}},
+            {"Lyn" : {"Strength": 6, "Dexterity": 18, "Constitution": 4, "Inteligence": 6, "Wisdom": 6, "Influence": 10}},
+            {"Strale" : {"Strength": 6, "Dexterity": 4, "Constitution": 4, "Inteligence": 18, "Wisdom": 16, "Influence": 4}},
+            {"Guddommelig" : {"Strength": 18, "Dexterity": 6, "Constitution": 16, "Inteligence": 2, "Wisdom": 2, "Influence": 6}},
+            {"Daggry" : {"Strength": 8, "Dexterity": 18, "Constitution": 6, "Inteligence": 2, "Wisdom": 0, "Influence": 16}},
+            {"Fredsstifter" : {"Strength": 2, "Dexterity": 4, "Constitution": 2, "Inteligence": 18, "Wisdom": 18, "Influence": 6}},
+            {"Fortryder" : {"Strength": 16, "Dexterity": 8, "Constitution": 16, "Inteligence": 6, "Wisdom": 4, "Influence": 0}},
+            {"Skygger" : {"Strength": 8, "Dexterity": 18, "Constitution": 6, "Inteligence": 4, "Wisdom": 4, "Influence": 10}},
+            {"Mork" : {"Strength": 4, "Dexterity": 6, "Constitution": 0, "Inteligence": 16, "Wisdom": 18, "Influence": 6}}
+        ]    
+        
+    },
+    {
+        "Especies": "BacthuruMann",
+        "SubSpecies": 
+        [
+            {"Vouno" : {"Strength": 16, "Dexterity": 8, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 6}},
+            {"Pediada" : {"Strength": 8, "Dexterity": 18, "Constitution": 6, "Inteligence": 6, "Wisdom": 6, "Influence": 6}},
+            {"Dasos" : {"Strength": 6, "Dexterity": 6, "Constitution": 0, "Inteligence": 18, "Wisdom": 16, "Influence": 4}}
         ]
     },
-    //BacthuruMann
     {
-        Especies: "BäcthuruMann",
-        SubSpecies: [
-            {"Vounó" : {Strengh: 16, Dexterity: 8, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 6}},
-            {"Pediáda" : {Strengh: 8, Dexterity: 18, Constitution: 6, Inteligence: 6, Wisdom: 6, Influence: 6}},
-            {"Dásos" : {Strengh: 6, Dexterity: 6, Constitution: 0, Inteligence: 18, Wisdom: 16, Influence: 4}}
+        "Especies": "Konchuningen",
+        "SubSpecies": 
+        [
+            {"Tokojirami" : {"Strength": 8, "Dexterity": 8, "Constitution": 4, "Inteligence": 6, "Wisdom": 6, "Influence": -2}},
+            {"Kabutomushi" : {"Strength": 8, "Dexterity": 2, "Constitution": 6, "Inteligence": 4, "Wisdom": 4, "Influence": 2}},
+            {"Supaida" : {"Strength": 2, "Dexterity": 4, "Constitution": 2, "Inteligence": 8, "Wisdom": 6, "Influence": 6}},
+            {"Kamakiri" : {"Strength": 6, "Dexterity": 8, "Constitution":6 , "Inteligence": 4, "Wisdom": 4, "Influence": 10}}
         ]
     },
-    //Konchunigen
     {
-        Especies: "Konchūningen",
-        SubSpecies: [
-             {"Tokojirami" : {Strengh: 8, Dexterity: 8, Constitution: 4, Inteligence: 6, Wisdom: 6, Influence: -2}},
-             {"Kabutomushi" : {Strengh: 8, Dexterity: 2, Constitution: 6, Inteligence: 4, Wisdom: 4, Influence: 2}},
-             {"Supaidā" : {Strengh: 2, Dexterity: 4, Constitution: 2, Inteligence: 8, Wisdom: 6, Influence: 6}},
-             {"Kamakiri" : {Strengh: 6, Dexterity: 8, Constitution:6 , Inteligence: 4, Wisdom: 4, Influence: 10}}
+        "Especies": "Orkayn",
+        "SubSpecies": 
+        [
+            {"Gora" : {"Strength": 8, "Dexterity": 4, "Constitution": 6, "Inteligence": 4, "Wisdom": 0, "Influence": 4}},
+            {"Prostoy" : {"Strength": 6, "Dexterity": 6, "Constitution": 4, "Inteligence": 2, "Wisdom": 2, "Influence": 6}},
+            {"Les" : {"Strength": 6, "Dexterity": 4, "Constitution": 2, "Inteligence": 0, "Wisdom": 6, "Influence": 2}},
+            {"More" : {"Strength": 8, "Dexterity": 4, "Constitution": 4, "Inteligence": 6, "Wisdom": 4, "Influence": 4}}
         ]
     },
-    //Orkayn
     {
-        Especies: "Orkayn",
-        SubSpecies: [
-             {"Gora" : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 4, Wisdom: 0, Influence: 4}},
-             {"Prostoy" : {Strengh: 6, Dexterity: 6, Constitution: 4, Inteligence: 2, Wisdom: 2, Influence: 6}},
-             {"Les" : {Strengh: 6, Dexterity: 4, Constitution: 2, Inteligence: 0, Wisdom: 6, Influence: 2}},
-             {"More" : {Strengh: 8, Dexterity: 4, Constitution: 4, Inteligence: 6, Wisdom: 4, Influence: 4}}
+        "Especies": "Vampyrium",
+        "SubSpecies": 
+        [    
+            {"Egiptus" : {"Strength": 4, "Dexterity": 6, "Constitution": 8, "Inteligence": 6, "Wisdom": 8, "Influence": 0}},
+            {"Tundrai" : {"Strength": 10, "Dexterity": 8, "Constitution": 10, "Inteligence": 6, "Wisdom": 10, "Influence": 4}},
+            {"Efolus" : {"Strength": 4, "Dexterity": 6, "Constitution": 8, "Inteligence": 2, "Wisdom": 4, "Influence": 6}}
         ]
     },
-    //Vampyrium
     {
-        Especies: "Vampyrium",
-        SubSpecies: [
-             {"Egiptus" : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 6, Wisdom: 8, Influence: 0}},
-             {"Tundrai" : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 10, Influence: 4}},
-             {"Efolus" : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 2, Wisdom: 4, Influence: 6}}
-
-//"SkrinkyShipa
-
-    Especies: "SkrinkyShipa"
-    {
-        SubSpecies:
-            {
-             {"Arcana" {Strengh: 4, Dexterity: 2, Constitution: 8, Inteligence: 6, Wisdom: 6, Influence: 0}}
-             {"Saguinai" {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 4, Wisdom: 4, Influence: 0}}
-             {"Infamus" {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 4, Wisdom: 2, Influence: 0}}
-            }
+    "Especies": "SkrinkyShipa",
+    "SubSpecies":
+        [
+            {"Arcana" : {"Strength": 4, "Dexterity": 2, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 0}},
+            {"Saguinai" : {"Strength": 6, "Dexterity": 4, "Constitution": 10, "Inteligence": 4, "Wisdom": 4, "Influence": 0}},
+            {"Infamus" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 4, "Wisdom": 2, "Influence": 0}}
+        ]
     }
+]
