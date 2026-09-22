@@ -13,46 +13,48 @@
     {    
         Especies: "Erkref",
         SubSpecies: [
-            {SubEspecies : "Alticimo", Modifiers : {Strengh: 6, Dexterity: 2, Constitution: 4, Inteligence: 0, Wisdom: 0, Influence: 10}},
-            {SubEspecies : "Florestal", Modifiers : {Strengh: 8, Dexterity: 6, Constitution: -2, Inteligence: 4, Wisdom: 6, Influence: 6}},
-            {SubEspecies : "Cavernoso", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 4, Inteligence: 6, Wisdom: 2, Influence: 0}}
+            {"Alticimo" : {Strengh: 6, Dexterity: 2, Constitution: 4, Inteligence: 0, Wisdom: 0, Influence: 10}},
+            {"Florestal" : {Strengh: 8, Dexterity: 6, Constitution: -2, Inteligence: 4, Wisdom: 6, Influence: 6}},
+            {"Cavernoso" : {Strengh: 10, Dexterity: 2, Constitution: 4, Inteligence: 6, Wisdom: 2, Influence: 0}}
         ]
     },
     //UnterMann
     {
         Especies : "UnterMann",
         SubSpecies: [
-            {SubEspecies: "Steam", Modifiers : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}},
-            {SubEspecies: "Hextec", Modifiers : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}},
-            {SubEspecies: "Tesla", Modifiers : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}},
-            {SubEspecies: "Nuclear", Modifiers : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}},
-            {SubEspecies: "Solar", Modifiers : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
-            {SubEspecies: "Vulcan", Modifiers : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
+            {"Steam" : {Strengh: 4, Dexterity: 8, Constitution: 8, Inteligence: 10, Wisdom: 6, Influence: 4}},
+            {"Hextec" : {Strengh: 4, Dexterity: 6, Constitution: 8, Inteligence: 10, Wisdom: 2, Influence: 10}},
+            {"Tesla" : {Strengh: 0, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 10, Influence: 8}},
+            {"Nuclear" : {Strengh: 10, Dexterity: 2, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 4}},
+            {"Solar" : {Strengh: 4, Dexterity: 10, Constitution: 0, Inteligence: 10, Wisdom: 8, Influence: 8}},
+            {"Vulcan" : {Strengh: 6, Dexterity: 4, Constitution: 10, Inteligence: 8, Wisdom: 6, Influence: 6}}
         ]
     },
     //KrunsterMann
     {
         Especies: "KrunsterMann",
         SubSpecies: [
-            {SubEspecies : "Motanhoso", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8 }},
-            {SubEspecies : "Pantanes", Modifiers : {Strengh: 8, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 8, Influence: 10 }},
-            {SubEspecies : "Maritmo", Modifiers : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 8, Wisdom: 8, Influence: 6 }},
-            {SubEspecies : "Serpentai", Modifiers : {Strengh: 6, Dexterity: 12, Constitution: 2, Inteligence: 0, Wisdom: 4, Influence: -2 }},
+            {"Motanhoso" : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 6, Wisdom: 8, Influence: 8 }},
+            {"Pantanes" : {Strengh: 8, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 8, Influence: 10 }},
+            {"Maritmo" : {Strengh: 10, Dexterity: 8, Constitution: 10, Inteligence: 8, Wisdom: 8, Influence: 6 }},
+            {"Serpentai" : {Strengh: 6, Dexterity: 12, Constitution: 2, Inteligence: 0, Wisdom: 4, Influence: -2 }},
         ]
     },
     //WollMann
     {
-        Especies: "WollMann",
+        Especies: "WollMann":
+        {
         SubSpecies: [
-            {"Bestialys" : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 6}},
-            {"Agilitys" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
-            {"Erghtipyos" : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 10}},
-            {"Mares" : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
-            {"Florectus" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
-            {"Superium" : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 4, Wisdom: 6, Influence: 8}},
-            {"Puro" : {Strengh: 6, Dexterity: 0, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 4}},
-            {"Cidadenho" : {Strengh: 4, Dexterity: 8, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 8}}
-        ]
+                {"Bestialys" : {Strengh: 8, Dexterity: 6, Constitution: 6, Inteligence: 8, Wisdom: 6, Influence: 6}},
+                {"Agilitys" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
+                {"Erghtipyos" : {Strengh: 6, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 10}},
+                {"Mares" : {Strengh: 8, Dexterity: 6, Constitution: 8, Inteligence: 8, Wisdom: 2, Influence: 8}},
+                {"Florectus" : {Strengh: 6, Dexterity: 8, Constitution: 8, Inteligence: 2, Wisdom: 8, Influence: 8}},
+                {"Superium" : {Strengh: 8, Dexterity: 4, Constitution: 6, Inteligence: 4, Wisdom: 6, Influence: 8}},
+                {"Puro" : {Strengh: 6, Dexterity: 0, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 4}},
+                {"Cidadenho" : {Strengh: 4, Dexterity: 8, Constitution: 4, Inteligence: 8, Wisdom: 8, Influence: 8}}
+            ]
+        }
     },
     //NeekshMann
     {
