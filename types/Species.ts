@@ -8,6 +8,7 @@
 //  The only excepition is: "Wollmann" will got the recessive specie for the humanoid form. 
 //  Some Kindoms and Land's can become be characterist of culture then character and can give Buff or Nerff on they.
 //  Like: A Human Egipcious can go to north. But they will got a D6 less then Stamina and a d4 less in Dex.
+//  all species and sub-species information was moved to the file: Atributes/Species.json.
 
 import {Attributes} from "./Atributes";
 
