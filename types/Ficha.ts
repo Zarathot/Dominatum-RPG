@@ -1,5 +1,5 @@
 import {Attributes} from "./Atributes";
-import { Species, SubSpecies } from "./Species";
+import { Species,  } from "../Atributes/Species.json";
 
 type Ficha = {
     Name: string;
@@ -10,4 +10,4 @@ type Ficha = {
     Player_Atributes: number;
 };
 
-const Ficha [Attributes.Strengh]= [ Attributes.Strengh + Species ]; 
+const Ficha [Attributes.Strengh]= [ Attributes.Strengh + Species ];
