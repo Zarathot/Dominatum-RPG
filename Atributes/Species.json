@@ -330,15 +330,95 @@
     {
         "Especies": "Costrum",
         "SubSpecies":[
-            {"Marchtum'Mertalum" : {"Strength": 12, "Dexterity": 0, "Constitution": 10, "Inteligence": 0, "Wisdom": 2, "Influence": 6}},
-            {"Marchtum'Rochus" : {"Strength": 10, "Dexterity": 0, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 0}},
-            {"Marchtum'FolkenFlash" : {"Strength": 4, "Dexterity": 6, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 0}},
-            {"Marchtum'Carnai" : {"Strength": 4, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 8, "Influence": -4}},
-            {"Marchtum'IntraCarnai" : {"Strength": 8, "Dexterity": 6, "Constitution": 0, "Inteligence": 4, "Wisdom": 6, "Influence": 6}},
-            {"Marchtum'Runus" : {"Strength": -2, "Dexterity": 8, "Constitution": -2, "Inteligence": 10, "Wisdom": 10, "Influence": 6}},
-            {"Nier'Rochus" : {"Strength": 12, "Dexterity": 0, "Constitution": 10, "Inteligence": 6, "Wisdom": 6, "Influence": 6}},
-            {"Nier'Fux" : {"Strength": 12, "Dexterity": 10, "Constitution": 8, "Inteligence": 4, "Wisdom": 4, "Influence": 2}},
-            {"Nier'CarnaiLix" : {"Strength": 10, "Dexterity": 12, "Constitution": 8, "Inteligence": 22, "Wisdom": 6, "Influence": 2}},
+            {"Marchtum'Mertalum" : 
+                {
+                "Strength": 12, 
+                "Dexterity": 0, 
+                "Constitution": 10, 
+                "Inteligence": 0, 
+                "Wisdom": 2, 
+                "Influence": 6
+                }
+            },
+            {"Marchtum'Rochus" : 
+                {
+                "Strength": 10,
+                "Dexterity": 0,
+                "Constitution": 8,
+                "Inteligence": 6,
+                "Wisdom": 6,
+                "Influence": 0
+                }
+            },
+            {"Marchtum'FolkenFlash" : 
+                {
+                "Strength": 4,
+                "Dexterity": 6,
+                "Constitution": 4,
+                "Inteligence": 8,
+                "Wisdom": 8,
+                "Influence": 0
+                }
+            },
+            {"Marchtum'Carnai" : 
+                {
+                "Strength": 4,
+                "Dexterity": 8,
+                "Constitution": 6, 
+                "Inteligence": 8, 
+                "Wisdom": 8, 
+                "Influence": -4
+                }
+            },
+            {"Marchtum'IntraCarnai" : 
+                {
+                "Strength": 8,
+                "Dexterity": 6, 
+                "Constitution": 0, 
+                "Inteligence": 4, 
+                "Wisdom": 6, 
+                "Influence": 6
+                }
+            },
+            {"Marchtum'Runus" : {
+                "Strength": -2, 
+                "Dexterity": 8, 
+                "Constitution": -2, 
+                "Inteligence": 10,
+                "Wisdom": 10, 
+                "Influence": 6
+                }
+            },
+            {"Nier'Rochus" : 
+                {
+                "Strength": 12, 
+                "Dexterity": 0, 
+                "Constitution": 10, 
+                "Inteligence": 6, 
+                "Wisdom": 6, 
+                "Influence": 6
+                }
+            },
+            {"Nier'Fux" : 
+                {
+                "Strength": 12,
+                "Dexterity": 10,
+                "Constitution": 8,
+                "Inteligence": 4,
+                "Wisdom": 4,
+                "Influence": 2
+                }
+            },
+            {"Nier'CarnaiLix" : 
+                {
+                "Strength": 10,
+                "Dexterity": 12,
+                "Constitution": 8,
+                "Inteligence": 22,
+                "Wisdom": 6,
+                "Influence": 2
+                }
+            },
             {"Nier'AquaLix" : {"Strength": 8, "Dexterity": 8, "Constitution": 6, "Inteligence": 8, "Wisdom": 4, "Influence": 6}},
             {"Nier'Runus" : {"Strength": -2, "Dexterity": 12, "Constitution": -2, "Inteligence": 12, "Wisdom": 12, "Influence": 8}},
             {"Nier'Tierpus" : {"Strength": 10, "Dexterity": 10, "Constitution": -4, "Inteligence": 10, "Wisdom": 8, "Influence": 6}},
@@ -496,9 +576,36 @@
     "Especies": "SkrinkyShipa",
     "SubSpecies":
         [
-            {"Arcana" : {"Strength": 4, "Dexterity": 2, "Constitution": 8, "Inteligence": 6, "Wisdom": 6, "Influence": 0}},
-            {"Saguinai" : {"Strength": 6, "Dexterity": 4, "Constitution": 10, "Inteligence": 4, "Wisdom": 4, "Influence": 0}},
-            {"Infamus" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 4, "Wisdom": 2, "Influence": 0}}
+            {"Arcana" : 
+                {
+                "Strength": 4,
+                "Dexterity": 2,
+                "Constitution": 8, 
+                "Inteligence": 6, 
+                "Wisdom": 6, 
+                "Influence": 0
+                }
+            },
+            {"Saguinai" : 
+                {
+                "Strength": 6,
+                "Dexterity": 4,
+                "Constitution": 10,
+                "Inteligence": 4,
+                "Wisdom": 4,
+                "Influence": 0
+                }
+            },
+            {"Infamus" : 
+                {
+                "Strength": 8,
+                "Dexterity": 6,
+                "Constitution": 8,
+                "Inteligence": 4,
+                "Wisdom": 2,
+                "Influence": 0
+                }
+            }
         ]
     }
 ]
