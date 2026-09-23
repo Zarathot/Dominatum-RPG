@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Dominatum RPG</title>
+        <link rel="stylesheet" href="../User Interface/Player Interface.html">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Dominatum RPG</h1>
+            <div class="character-sheet">
+                <h2>Character Sheet</h2>
+                <div class="attribute">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div class="attribute">
+                    <label for="species">Species:</label>
+                    <select id="species" name="species">
+                        <import { Species} from "../Atributes/Species.json";>
+                        </import>
+                    </select>
+                </div>
+                <div class="attribute">
+                    <label for="subspecies">Subspecies:</label>
+                    <select id="subspecies" name="subspecies">
+                        <import { SubSpecies} from "../Atributes/Species.json";>
+
+                        </import>
+                    </select>
+                </div>
+                <!-- Additional attributes can be added here -->
+            </div>
+        </div>
+        <script src="../types/Ficha.ts"></script>
+    </body>
+</html>
