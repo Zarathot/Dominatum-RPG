@@ -11,15 +11,19 @@
 //  all species and sub-species information was moved to the file: Atributes/Species.json.
 
 import {Attributes} from "./Atributes";
+import SpeciesData from "../Atributes/Species.json";
 
 export type SubSpecies = { 
     SubEspecies : string;
-    Modifiers?: Partial<Attributes>;
+    Modifiers_Sub_Species_Base?: Partial<Attributes>;
+    Modifiers_Sub_Species?: Partial<typeof SpeciesData>;
     allowedCultures?: string[];
 };
 
 export type Species = { 
     Especies : string;
-    SubSpecies?: SubSpecies[];
-    Modifiers?: Partial<Attributes>;
+    Modifiers_Specie_Base?: Partial<Attributes>;
+    Modifiers_Species?: Partial<typeof SpeciesData>;
 };
+
+console.log(Species.toString("humano"));
