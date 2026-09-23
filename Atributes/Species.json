@@ -3,20 +3,92 @@
         "Especies": "Humano",
         "SubSpecies": 
         [
-            {"Imperium" : {"Strength" : 2, "Dexterity" : 10, "Constitution": 6, "Inteligence" : -2, "Wisdom": 8, "Influence": 6}},
-            {"Egipscio" : {"Strength" : 8, "Dexterity" : 6, "Constitution": 4, "Inteligence" : 10, "Wisdom": -2, "Influence": 4}},
-            {"Costeiro" : {"Strength" : 4, "Dexterity" : 10, "Constitution" : 8, "Inteligence" : 0, "Wisdom": 6, "Influence" : 2}},
-            {"Nortenho" : {"Strength" : 10, "Dexterity" : 4, "Constitution" : 6, "Inteligence" : 0, "Wisdom": 2, "Influence": 8}},
-            {"Superior" : {"Strength" : 4, "Dexterity" : 6, "Constitution" : 2, "Inteligence" : 10, "Wisdom" : 8, "Influence": 0}}
+            {"Imperium" : 
+                {
+                "Strength" : 2,
+                "Dexterity" : 10,
+                "Constitution": 6,
+                "Inteligence" : 4,
+                "Wisdom": 2,
+                "Influence": 6
+                }
+            },
+            {"Egipscio" : 
+                {
+                "Strength" : 8,
+                "Dexterity" : 6, 
+                "Constitution": 4, 
+                "Inteligence" : 10, 
+                "Wisdom": -2, 
+                "Influence": 4
+                }
+            },
+            {"Costeiro" : 
+                {
+                "Strength" : 4, 
+                "Dexterity" : 10, 
+                "Constitution" : 8, 
+                "Inteligence" : 0, 
+                "Wisdom": 6, 
+                "Influence" : 2
+                }
+            },
+            {"Nortenho" : 
+                {
+                "Strength" : 10, 
+                "Dexterity" : 4, 
+                "Constitution" : 6, 
+                "Inteligence" : 0, 
+                "Wisdom": 2, 
+                "Influence": 8
+                }
+            },
+            {"Superior" : 
+                {
+                "Strength" : 4, 
+                "Dexterity" : 6, 
+                "Constitution" : 2, 
+                "Inteligence" : 10, 
+                "Wisdom" : 8, 
+                "Influence": 0
+                }
+            }
         ]
     },
     {    
         "Especies": "Erkref",
         "SubSpecies": 
         [
-            {"Alticimo" : {"Strength": 6, "Dexterity": 2, "Constitution": 4, "Inteligence": 0, "Wisdom": 0, "Influence": 10}},
-            {"Florestal" : {"Strength": 8, "Dexterity": 6, "Constitution": -2, "Inteligence": 4, "Wisdom": 6, "Influence": 6}},
-            {"Cavernoso" : {"Strength": 10, "Dexterity": 2, "Constitution": 4, "Inteligence": 6, "Wisdom": 2, "Influence": 0}}
+            {"Alticimo" : 
+                {
+                "Strength": 6, 
+                "Dexterity": 2, 
+                "Constitution": 4, 
+                "Inteligence": 0, 
+                "Wisdom": 0, 
+                "Influence": 10
+                }
+            },
+            {"Florestal" : 
+                {
+                "Strength": 8, 
+                "Dexterity": 6, 
+                "Constitution": -2, 
+                "Inteligence": 4, 
+                "Wisdom": 6, 
+                "Influence": 6
+                }
+            },
+            {"Cavernoso" : 
+                {
+                "Strength": 10, 
+                "Dexterity": 2, 
+                "Constitution": 4, 
+                "Inteligence": 6, 
+                "Wisdom": 2, 
+                "Influence": 0
+                }
+            }
         ]
     },
      
@@ -24,12 +96,66 @@
         "Especies" : "UnterMann",
         "SubSpecies": 
         [
-            {"Steam" : {"Strength": 4, "Dexterity": 8, "Constitution": 8, "Inteligence": 10, "Wisdom": 6, "Influence": 4}},
-            {"Hextec" : {"Strength": 4, "Dexterity": 6, "Constitution": 8, "Inteligence": 10, "Wisdom": 2, "Influence": 10}},
-            {"Tesla" : {"Strength": 0, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 10, "Influence": 8}},
-            {"Nuclear" : {"Strength": 10, "Dexterity": 2, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 4}},
-            {"Solar" : {"Strength": 4, "Dexterity": 10, "Constitution": 0, "Inteligence": 10, "Wisdom": 8, "Influence": 8}},
-            {"Vulcan" : {"Strength": 6, "Dexterity": 4, "Constitution": 10, "Inteligence": 8, "Wisdom": 6, "Influence": 6}}
+            {"Steam" : 
+                {
+                "Strength": 4,
+                "Dexterity": 8,
+                "Constitution": 8,
+                "Inteligence": 10,
+                "Wisdom": 6,
+                "Influence": 4
+                }
+            },
+            {"Hextec" : 
+                {
+                "Strength": 4,
+                "Dexterity": 6,
+                "Constitution": 8,
+                "Inteligence": 10,
+                "Wisdom": 2,
+                "Influence": 10
+                }
+            },
+            {"Tesla" : 
+                {
+                "Strength": 0,
+                "Dexterity": 6,
+                "Constitution": 8,
+                "Inteligence": 8,
+                "Wisdom": 10,
+                "Influence": 8
+                }
+            },
+            {"Nuclear" : 
+                {
+                "Strength": 10,
+                "Dexterity": 2,
+                "Constitution": 10,
+                "Inteligence": 8,
+                "Wisdom": 6,
+                "Influence": 4
+                }
+            },
+            {"Solar" : 
+                {
+                "Strength": 4,
+                "Dexterity": 10,
+                "Constitution": 0,
+                "Inteligence": 10,
+                "Wisdom": 8,
+                "Influence": 8
+                }
+            },
+            {"Vulcan" : 
+                {
+                "Strength": 6,
+                "Dexterity": 4,
+                "Constitution": 10,
+                "Inteligence": 8,
+                "Wisdom": 6,
+                "Influence": 6
+                }
+            }
         ]
     },
      
@@ -37,10 +163,46 @@
         "Especies": "KrunsterMann",
         "SubSpecies": 
         [
-            {"Motanhoso" : {"Strength": 10, "Dexterity": 8, "Constitution": 10, "Inteligence": 6, "Wisdom": 8, "Influence": 8 }},
-            {"Pantanes" : {"Strength": 8, "Dexterity": 8, "Constitution": 8, "Inteligence": 8, "Wisdom": 8, "Influence": 10 }},
-            {"Maritmo" : {"Strength": 10, "Dexterity": 8, "Constitution": 10, "Inteligence": 8, "Wisdom": 8, "Influence": 6 }},
-            {"Serpentai" : {"Strength": 6, "Dexterity": 12, "Constitution": 2, "Inteligence": 0, "Wisdom": 4, "Influence": -2 }}
+            {"Motanhoso" : 
+                {
+                "Strength": 10,
+                "Dexterity": 8,
+                "Constitution": 10, 
+                "Inteligence": 6,
+                "Wisdom": 8, 
+                "Influence": 8 
+                }
+            },
+            {"Pantanes" : 
+                {
+                "Strength": 8,
+                "Dexterity": 8,
+                "Constitution": 8,
+                "Inteligence": 8,
+                "Wisdom": 8,
+                "Influence": 10
+                }
+            },
+            {"Maritmo" : 
+                {
+                "Strength": 10,
+                "Dexterity": 8,
+                "Constitution": 10,
+                "Inteligence": 8,
+                "Wisdom": 8,
+                "Influence": 6 
+                }
+            },
+            {"Serpentai" : 
+                {
+                "Strength": 6,
+                "Dexterity": 12,
+                "Constitution": 2,
+                "Inteligence": 0,
+                "Wisdom": 4,
+                "Influence": -2 
+                }
+            }
         ]
     },
      
@@ -48,23 +210,121 @@
         "Especies": "WollMann",
         "SubSpecies": 
         [
-                {"Bestialys" : {"Strength": 8, "Dexterity": 6, "Constitution": 6, "Inteligence": 8, "Wisdom": 6, "Influence": 6}},
-                {"Agilitys" : {"Strength": 6, "Dexterity": 8, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 8}},
-                {"Erghtipyos" : {"Strength": 6, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 10}},
-                {"Mares" : {"Strength": 8, "Dexterity": 6, "Constitution": 8, "Inteligence": 8, "Wisdom": 2, "Influence": 8}},
-                {"Florectus" : {"Strength": 6, "Dexterity": 8, "Constitution": 8, "Inteligence": 2, "Wisdom": 8, "Influence": 8}},
-                {"Superium" : {"Strength": 8, "Dexterity": 4, "Constitution": 6, "Inteligence": 4, "Wisdom": 6, "Influence": 8}},
-                {"Puro" : {"Strength": 6, "Dexterity": 0, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 4}},
-                {"Cidadenho" : {"Strength": 4, "Dexterity": 8, "Constitution": 4, "Inteligence": 8, "Wisdom": 8, "Influence": 8}}
+                {"Bestialys" : 
+                    {
+                    "Strength": 8, 
+                    "Dexterity": 6,
+                    "Constitution": 6, 
+                    "Inteligence": 8, 
+                    "Wisdom": 6, 
+                    "Influence": 6
+                    }
+                },
+                {"Agilitys" : 
+                    {
+                    "Strength": 6,
+                    "Dexterity": 8,
+                    "Constitution": 8,
+                    "Inteligence": 8,
+                    "Wisdom": 2,
+                    "Influence": 8
+                    }
+                },
+                {"Erghtipyos" : 
+                    {
+                    "Strength": 6,
+                    "Dexterity": 6,
+                    "Constitution": 8,
+                    "Inteligence": 8,
+                    "Wisdom": 2,
+                    "Influence": 10
+                    }
+                },
+                {"Mares" : 
+                    {
+                    "Strength": 8,
+                    "Dexterity": 6,
+                    "Constitution": 8,
+                    "Inteligence": 8,
+                    "Wisdom": 2,
+                    "Influence": 8
+                    }
+                },
+                {"Florectus" : 
+                    {
+                    "Strength": 6,
+                    "Dexterity": 8,
+                    "Constitution": 8,
+                    "Inteligence": 2,
+                    "Wisdom": 8,
+                    "Influence": 8
+                    }
+                },
+                {"Superium" : 
+                    {
+                    "Strength": 8,
+                    "Dexterity": 4,
+                    "Constitution": 6,
+                    "Inteligence": 4,
+                    "Wisdom": 6,
+                    "Influence": 8
+                    }
+                },
+                {"Puro" : 
+                    {
+                    "Strength": 6,
+                    "Dexterity": 0,
+                    "Constitution": 4,
+                    "Inteligence": 8,
+                    "Wisdom": 8,
+                    "Influence": 4
+                    }
+                },
+                {"Cidadenho" : 
+                    {
+                    "Strength": 4,
+                    "Dexterity": 6,
+                    "Constitution": 4,
+                    "Inteligence": 8,
+                    "Wisdom": 8,
+                    "Influence": 6
+                    }
+                }
             ]
     },
     {
         "Especies": "NeekshMann",
         "SubSpecies":
         [
-            {"Leopar" : {"Strength": 4, "Dexterity": 8, "Constitution": 4, "Inteligence": 6, "Wisdom": 8, "Influence": 10}},
-            {"Pyuman" : {"Strength": 10, "Dexterity": 6, "Constitution": 10, "Inteligence": 6, "Wisdom": 6, "Influence": 4}},
-            {"Tigrux" : {"Strength" : 8, "Dexterity": 6, "Constitution" : 8, "Inteligence" : -2, "Wisdom" : 4, "Influence" : 6}}
+            {"Leopar" : 
+                {
+                "Strength": 4, 
+                "Dexterity": 8, 
+                "Constitution": 4,
+                "Inteligence": 6, 
+                "Wisdom": 8, 
+                "Influence": 10
+                }
+            },
+            {"Pyuman" : 
+                {"Strength": 10, 
+                "Dexterity": 6, 
+                "Constitution": 10, 
+                "Inteligence": 6, 
+                "Wisdom": 6, 
+                "Influence": 4
+                }
+            },
+            {"Tigrux" : 
+                {
+                "Strength" : 8, 
+                "Dexterity": 6, 
+                "Constitution" : 8, 
+                "Inteligence" : -2, 
+                "Wisdom" : 4, 
+                "Influence" : 6
+                }
+            }
         ]
     },
     {
